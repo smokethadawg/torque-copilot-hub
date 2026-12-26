@@ -2,6 +2,10 @@
 
 Adam-directed AI collaboration hub: Torque + Copilot shared project state
 
+## Muse ↔ Copilot communication
+
+See [MUSE-COPILOT-COMMS.md](MUSE-COPILOT-COMMS.md) for the project handoff protocol between Muse (Meta AI) and Copilot.
+
 ## Test Message
 
 Protocol: COPILOT-TORQUE-1.0
