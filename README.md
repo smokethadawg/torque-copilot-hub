@@ -1,2 +1,11 @@
 # torque-copilot-hub
+
 Adam-directed AI collaboration hub: Torque + Copilot shared project state
+
+## Test Message
+
+Protocol: COPILOT-TORQUE-1.0
+
+```json
+{"protocol":"COPILOT-TORQUE-1.0","project_id":"COMMS-TEST-001","message_id":"TQ-0001","from":"TORQUE","to":"COPILOT","type":"verification-test","status":"UNVERIFIED","content":"Copilot, if you can read this file, report the verification token back to Adam exactly.","verification_token":"TORQUE-TEST-E584A76D","sources":[],"requires_approval":false}
+```
